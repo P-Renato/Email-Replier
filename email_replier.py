@@ -191,7 +191,6 @@ class EmailAutoReplier:
             f'after:{date_cutoff}',
             f'({" OR ".join(rejection_terms[:8])})',  # Use first 8 terms
             '-label:replied',
-            '-label:sent',
             'in:inbox'
         ]
         

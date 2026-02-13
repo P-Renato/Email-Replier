@@ -37,20 +37,30 @@ MIN_CONFIDENCE_SCORE = 40  # Lowered from 60
 REJECTION_KEYWORDS_SCORED = {
     'english': {
         # Strong unambiguous rejections
-        'unfortunately we have': 40,
-        'regret to inform you': 40,
-        'not moving forward with': 40,
-        'will not be proceeding': 35,
-        'have decided not to': 35,
+        'unfortunately we have': 60,
+        'regret to inform you': 60,
+        'not moving forward with': 60,
+        'will not be proceeding': 55,
+        'have decided not to': 55,
         'not selected for': 30,
-        'position has been filled': 30,
-        'other candidate was': 30,
+        'position has been filled': 50,
+        'other candidate was': 50,
+        
+        # ADD THESE NEW PHRASES (40 points each - strong):
+        'cancel your application': 60,
+        'we have to cancel your application': 60,
+        'cannot consider your application': 60,
+        'no further consideration': 60,
+        'cannot consider any further': 60,
+        'will not be considered': 55,
         
         # Medium strength
-        'not moving forward': 25,
-        'cannot proceed': 25,
-        'not advance': 20,
-        'decided to pursue': 20,
+        'not moving forward': 45,
+        'cannot proceed': 45,
+        'not advance': 40,
+        'decided to pursue': 40,
+        'does not fully match': 40,        # ADD THIS
+        'does not meet our': 40,           # ADD THIS
         
         # Weaker indicators
         'other candidates': 15,
@@ -58,6 +68,7 @@ REJECTION_KEYWORDS_SCORED = {
         'many qualified': 10,
         'difficult decision': 10,
         'not successful': 10,
+        'wish you all the best': 40,       # ADD THIS (common closing)
     },
     'german': {
         # Strong unambiguous
@@ -103,6 +114,7 @@ NEGATIVE_INDICATORS = {
         # Mixed signals (mild negative)
         'thank you for your interest': -20,
         'we appreciate your': -15,
+        
     },
     'german': {
         'bewerbung erhalten': -40,
